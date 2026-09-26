@@ -6,7 +6,7 @@
 💡 Enthusiastic about creating innovative web applications and scalable solutions<br/>
 🧠 Strong interest in Problem Solving, Software Engineering & System Design<br/>
 🔥 Built AI-powered applications, SaaS platforms and collaborative systems<br/>
-🏆 Solved 300+ problems on LeetCode and continuously improving my DSA skills<br/>
+🏆 Solved 400+ problems on LeetCode and continuously improving my DSA skills<br/>
 🤝 Open Source Contributor and Lifelong Learner<br/>
 🌱 Always learning new technologies and turning ideas into reality<br/>
 
